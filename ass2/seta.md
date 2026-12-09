@@ -246,11 +246,11 @@ javac Main.java && java Main
 
 ```text
 Creating the ONE and only DatabaseConnection...
-Thread-2 got instance hash = 786867626
-Thread-1 got instance hash = 786867626
-Thread-3 got instance hash = 786867626
-Thread-5 got instance hash = 786867626
-Thread-4 got instance hash = 786867626
+Thread-4 got instance hash = 637978054
+Thread-2 got instance hash = 637978054
+Thread-3 got instance hash = 637978054
+Thread-1 got instance hash = 637978054
+Thread-5 got instance hash = 637978054
 Executing: SELECT * FROM students
 Same object? true
 ```

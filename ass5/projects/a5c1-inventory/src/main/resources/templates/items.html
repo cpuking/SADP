@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventory</title>
+  <style>
+    body { font-family: Arial; margin: 30px; }
+    table { border-collapse: collapse; width: 70%; }
+    th, td { border: 1px solid #999; padding: 8px; text-align: left; }
+    th { background: #eee; }
+    a.btn { padding: 5px 10px; background: #0066cc; color: white; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <h2>Inventory</h2>
+  <p><a class="btn" th:href="@{/items/new}">+ Add Item</a></p>
+
+  <table>
+    <tr><th>ID</th><th>Name</th><th>Quantity</th><th>Price</th><th>Actions</th></tr>
+    <tr th:each="item : ${items}">
+      <td th:text="${item.id}"></td>
+      <td th:text="${item.name}"></td>
+      <td th:text="${item.quantity}"></td>
+      <td th:text="${item.price}"></td>
+      <td>
+        <a th:href="@{/items/edit/{id}(id=${item.id})}">Edit</a> |
+        <a th:href="@{/items/delete/{id}(id=${item.id})}"
+           onclick="return confirm('Delete this item?')">Delete</a>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

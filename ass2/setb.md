@@ -153,13 +153,13 @@ javac Main.java && java Main
 **Output:**
 
 ```text
->>> Singleton object created by T4
-T3 -> instance 1277322943, counter = 4
-T5 -> instance 1277322943, counter = 5
-T2 -> instance 1277322943, counter = 1
-T1 -> instance 1277322943, counter = 6
-T6 -> instance 1277322943, counter = 3
-T4 -> instance 1277322943, counter = 2
+>>> Singleton object created by T6
+T6 -> instance 683753134, counter = 2
+T2 -> instance 683753134, counter = 3
+T3 -> instance 683753134, counter = 4
+T4 -> instance 683753134, counter = 5
+T1 -> instance 683753134, counter = 6
+T5 -> instance 683753134, counter = 1
 Final counter = 7 (6 threads + this call = 7)
 ```
 

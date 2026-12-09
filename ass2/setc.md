@@ -65,8 +65,8 @@ javac Main.java && java Main
 **Output:**
 
 ```text
-[14:37:11] INFO: User logged in
-[14:37:11] ERROR: Payment failed
+[22:16:19] INFO: User logged in
+[22:16:20] ERROR: Payment failed
 a == b ? true
 Total log entries: 2
 ```
